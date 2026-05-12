@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem D:\\\\PROJECTS\\\\diploma-landing -Exclude node_modules | ForEach-Object { $_.Name })",
+      "PowerShell(Get-ChildItem D:\\\\PROJECTS\\\\diploma-landing\\\\src -Recurse | Where-Object { -not $_.PSIsContainer } | Select-Object -ExpandProperty FullName | ForEach-Object { $_ -replace [regex]::Escape\\(\"D:\\\\PROJECTS\\\\diploma-landing\\\\\"\\), \"\" })"
+    ]
+  }
+}
